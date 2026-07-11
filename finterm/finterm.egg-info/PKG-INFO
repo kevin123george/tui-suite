@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: finterm
+Version: 0.2.0
+Summary: Open-source Bloomberg Terminal alternative — multi-asset TUI
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: textual>=0.29.0
+Requires-Dist: yfinance>=0.2.0
+Requires-Dist: plotext>=5.0.0
+Requires-Dist: pandas>=1.5.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: matplotlib>=3.7.0

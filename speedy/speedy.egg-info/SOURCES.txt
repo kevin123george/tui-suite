@@ -1,0 +1,9 @@
+pyproject.toml
+speedy/__init__.py
+speedy/main.py
+speedy.egg-info/PKG-INFO
+speedy.egg-info/SOURCES.txt
+speedy.egg-info/dependency_links.txt
+speedy.egg-info/entry_points.txt
+speedy.egg-info/requires.txt
+speedy.egg-info/top_level.txt

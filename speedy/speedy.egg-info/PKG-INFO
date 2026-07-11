@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: speedy
+Version: 0.1.0
+Summary: Terminal network speed test TUI
+License: MIT
+Requires-Python: >=3.10
+Requires-Dist: textual>=0.29.0
+Requires-Dist: plotext>=5.0.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: matplotlib>=3.7.0

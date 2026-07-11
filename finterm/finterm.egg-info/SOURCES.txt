@@ -1,0 +1,9 @@
+pyproject.toml
+finterm/__init__.py
+finterm/main.py
+finterm.egg-info/PKG-INFO
+finterm.egg-info/SOURCES.txt
+finterm.egg-info/dependency_links.txt
+finterm.egg-info/entry_points.txt
+finterm.egg-info/requires.txt
+finterm.egg-info/top_level.txt

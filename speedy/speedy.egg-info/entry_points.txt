@@ -1,0 +1,2 @@
+[console_scripts]
+speedy = speedy.main:run
