@@ -392,8 +392,10 @@ class NetWatchApp(App):
     DataTable { height: 1fr; }
     #chart-hist { height: 1fr; }
     #live-chart { height: 1fr; }
-    #speed-sc #scan-sc #trace-sc #dns-sc { height: 1fr; }
-    ScrollableContainer { height: 1fr; }
+    #speed-sc { height: 1fr; }
+    #scan-sc  { height: 1fr; }
+    #trace-sc { height: 1fr; }
+    #dns-sc   { height: 1fr; }
     #status { height: 1; padding: 0 2; color: #585b70; }
     """
 
